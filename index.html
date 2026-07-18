@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Manual Polícia FiveM</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+/* ... TODO O SEU CSS ... */
+
+ul.conteudo li{
+margin-bottom:18px;
+line-height:1.8;
+}
+
+/* COLE AQUI ↓↓↓ */
+
+.tabela-q{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:#1f1f1f;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.tabela-q th,
+.tabela-q td{
+    padding:14px 18px;
+    text-align:left;
+}
+
+.tabela-q thead{
+    background:#2b2b2b;
+}
+
+.tabela-q th{
+    color:#fff;
+    font-weight:700;
+    border-bottom:1px solid #444;
+}
+
+.tabela-q td{
+    color:#ddd;
+    border-bottom:1px solid #333;
+}
+
+.tabela-q tr:hover{
+    background:#282828;
+}
+
+.tabela-q td:nth-child(1),
+.tabela-q td:nth-child(3){
+    color:#4f8cff;
+    font-weight:bold;
+    width:120px;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+display:flex;
+background:#171717;
+color:#fff;
+height:100vh;
+overflow:hidden;
+}
+
+.sidebar{
+
+width:280px;
+background:#111;
+padding:25px;
+overflow-y:auto;
+
+}
+
+.logo{
+
+text-align:center;
+margin-bottom:30px;
+
+}
+
+.logo img{
+
+width:90px;
+
+}
+
+.logo h2{
+
+margin-top:10px;
+font-size:24px;
+
+}
+
+.menu{
+
+list-style:none;
+
+}
+
+.menu li{
+
+display:flex;
+align-items:center;
+gap:12px;
+padding:13px;
+margin-bottom:8px;
+border-radius:8px;
+cursor:pointer;
+transition:.25s;
+
+}
+
+.menu li:hover{
+
+background:#222;
+
+}
+
+.menu li.active{
+
+background:#2463ff;
+
+}
+
+.menu i{
+
+width:20px;
+text-align:center;
+
+}
+
+.main{
+
+flex:1;
+overflow:auto;
+
+}
+
+header{
+
+display:flex;
+justify-content:space-between;
+padding:20px;
+background:#1b1b1b;
+
+}
+
+.search input{
+
+width:350px;
+padding:12px;
+border:none;
+border-radius:8px;
+background:#2d2d2d;
+color:white;
+
+}
+
+button{
+
+padding:12px 22px;
+border:none;
+border-radius:8px;
+background:#2463ff;
+color:white;
+cursor:pointer;
+
+}
+
+.pagina{
+
+display:none;
+padding:40px;
+
+}
+
+.pagina.active{
+
+display:block;
+
+}
+
+.hero{
+
+text-align:center;
+padding:40px 30px 20px 30px;
+
+}
+
+.hero-logo{
+
+width:140px;
+margin-bottom:25px;
+
+}
+
+.hero h1{
+
+font-size:45px;
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+max-width:700px;
+margin:auto;
+line-height:1.8;
+font-size:18px;
+color:#cfcfcf;
+
+}
+.alerta-armamento{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    background:#382424;
+    border:1px solid #5a3131;
+    border-radius:8px;
+
+    padding:14px 18px;
+    margin:25px 0;
+
+    color:#f3f3f3;
+}
+
+.alerta-armamento i{
+    color:#ff4d4d;
+    font-size:18px;
+}
+/* --- ESTILIZAÇÃO DOS CARDS (CAIXINHAS) --- */
+.cards-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 25px;
+max-width: 1000px;
+margin: 40px auto 0 auto;
+padding: 0 20px;
+}
+
+.card {
+background: #111622;
+border: 2px solid #1a2333;
+border-radius: 14px;
+padding: 30px;
+text-align: left;
+cursor: pointer;
+transition: all 0.25s ease;
+}
+
+.card:hover {
+transform: translateY(-5px);
+border-color: #2463ff;
+box-shadow: 0 10px 20px rgba(36, 99, 255, 0.15);
+}
+
+.card i {
+font-size: 36px;
+color: #2463ff;
+margin-bottom: 20px;
+display: block;
+}
+
+.card h3 {
+font-size: 22px;
+font-weight: 600;
+margin-bottom: 12px;
+color: #ffffff;
+}
+
+.card p {
+font-size: 14px;
+color: #8fa0bc;
+line-height: 1.6;
+}
+/* ---------------------------------------- */
+
+h1{
+
+font-size:42px;
+margin-bottom:30px;
+
+}
+
+h2{
+
+margin-bottom:25px;
+
+}
+
+ul.conteudo{
+
+padding-left:25px;
+
+}
+
+ul.conteudo li{
+
+margin-bottom:18px;
+line-height:1.8;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+
+<img src="fivem_city_logo.png">
+
+<h2>Manual FiveM</h2>
+
+</div>
+
+<ul class="menu">
+
+<li id="menu-inicio" class="active" onclick="mostrarPagina('inicio',this)">
+<i class="fa-solid fa-house"></i>
+Início
+</li>
+
+<li id="menu-regras" onclick="mostrarPagina('regras',this)">
+<i class="fa-solid fa-book"></i>
+Regras
+</li>
+
+<li id="menu-patrulha" onclick="mostrarPagina('patrulha',this)">
+<i class="fa-solid fa-car"></i>
+Instruções de Patrulha
+</li>
+
+<li id="menu-abordagens" onclick="mostrarPagina('abordagens',this)">
+<i class="fa-solid fa-user-shield"></i>
+Abordagens
+</li>
+
+<li id="menu-acompanhamento" onclick="mostrarPagina('acompanhamento',this)">
+<i class="fa-solid fa-road"></i>
+Acompanhamento
+</li>
+
+<li id="menu-codigoq" onclick="mostrarPagina('codigoq',this)">
+<i class="fa-solid fa-radio"></i>
+Código Q
+</li>
+
+<li id="menu-viatura" onclick="mostrarPagina('viatura',this)">
+<i class="fa-solid fa-car-side"></i>
+Funções na Viatura
+</li>
+
+<li id="menu-codigos" onclick="mostrarPagina('codigos',this)">
+<i class="fa-solid fa-satellite-dish"></i>
+Códigos de Patrulha
+</li>
+
+<li id="menu-miranda" onclick="mostrarPagina('miranda',this)">
+<i class="fa-solid fa-scale-balanced"></i>
+Lei de Miranda
+</li>
+
+<li id="menu-fardamentos" onclick="mostrarPagina('fardamentos',this)">
+<i class="fa-solid fa-shirt"></i>
+Fardamentos
+</li>
+
+<li id="menu-armamento" onclick="mostrarPagina('armamento',this)">
+<i class="fa-solid fa-gun"></i>
+Armamento
+</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<header>
+
+<div class="search">
+
+<input placeholder="Pesquisar no Manual...">
+
+</div>
+
+<button>
+
+<i class="fa-solid fa-robot"></i>
+
+Perguntar
+
+</button>
+
+</header>
+
+<div id="inicio" class="pagina active">
+
+<div class="hero">
+
+<img src="fivem_city_logo.png" class="hero-logo">
+
+<h1>Manual da Polícia FiveM</h1>
+
+<p>
+
+Bem-vindo ao Manual Oficial da Polícia.
+Aqui você encontrará todas as regras,
+procedimentos, códigos e instruções da corporação.
+
+</p>
+
+</div>
+
+<!-- SEÇÃO DAS CAIXINHAS ADICIONADA AQUI -->
+<div class="cards-grid">
+
+<div class="card" onclick="clicarDoCard('regras')">
+<i class="fa-solid fa-book"></i>
+<h3>Regras Gerais</h3>
+<p>Conheça todas as regras obrigatórias da corporação.</p>
+</div>
+
+<div class="card" onclick="clicarDoCard('patrulha')">
+<i class="fa-solid fa-car"></i>
+<h3>Patrulhamento</h3>
+<p>Aprenda como realizar patrulhas corretamente.</p>
+</div>
+
+<div class="card" onclick="clicarDoCard('codigoq')">
+<i class="fa-solid fa-radio"></i>
+<h3>Códigos Q</h3>
+<p>Todos os códigos utilizados na rádio policial.</p>
+</div>
+
+<div class="card" onclick="clicarDoCard('miranda')">
+<i class="fa-solid fa-scale-balanced"></i>
+<h3>Lei de Miranda</h3>
+<p>Direitos do cidadão durante a prisão.</p>
+</div>
+
+<div class="card" onclick="clicarDoCard('fardamentos')">
+<i class="fa-solid fa-shirt"></i>
+<h3>Fardamentos</h3>
+<p>Uniformes autorizados por patente.</p>
+</div>
+
+<div class="card" onclick="clicarDoCard('armamento')">
+<i class="fa-solid fa-gun"></i>
+<h3>Armamentos</h3>
+<p>Equipamentos permitidos para cada cargo.</p>
+</div>
+
+</div>
+
+</div>
+
+<div id="regras" class="pagina">
+
+<h1>📖 Regras</h1>
+
+<h2>REGULAMENTO BÁSICO</h2>
+
+<ul class="conteudo">
+
+<li> O respeito é obrigatório tanto entre os oficiais, independentemente da patente, quanto em relação aos civis. A postura profissional deve ser mantida a todo momento.</li>
+
+<li>Todos os oficiais, enquanto em serviço, devem respeitar rigorosamente as normas da corporação. Nenhum oficial está acima da lei. Quebrar esta regra resultará em punições adequadas..</li>
+
+<li>Em caso de conflito entre oficiais, insatisfação com a corporação, abuso de poder ou autoridade, deve-se reportar o caso ao Coronel, sempre com provas, para que seja resolvido o mais rápido possível.</li>
+
+<li>O uso correto do fardamento é essencial. Oficiais que usarem uniformes inadequados à sua patente, ou estiverem com uniformes alterados, incompletos ou sem as peças apropriadas, estarão sujeitos a advertência por falha de conduta.</li>
+
+<li>Qualquer forma de preconceito, racismo, homofobia ou discriminação contra civis ou colegas de trabalho será intolerável e resultará em exoneração imediata.</li>
+
+<li>É proibido reproduzir músicas em volume alto ou poluir a comunicação via rádio durante patrulhamentos. A prioridade é sempre prestar atenção na rádio enquanto estiver em serviço.</li>
+
+<li>Os equipamentos militares devem ser manuseados com extremo cuidado. Disparos acidentais ou uso imprudente de armamentos e equipamentos serão considerados uma falha grave.</li>
+
+<li> Não encaminhe um civil para a prisão sem dizer seus direitos.</li>
+
+<li>Deixar viaturas abandonadas nas dependências do departamento é proibido. Oficiais que infringirem essa regra serão multados.</li>
+
+<li>O Reanimar só pode ser usado no departamento policial ou hospital.</li>
+
+<li>É proibido portar equipamentos militares enquanto estiver fora de serviço. É permitido apenas o porte da pistola Glock e 50 munições para defesa pessoal.</li>
+</ul>
+
+</div>
+
+<div id="patrulha" class="pagina">
+
+<h1>🚔 Instruções de Patrulha</h1>
+
+<p>
+<li> Sempre anunciar no chat interno da policia quando iniciar uma patrulha.</li>
+
+<li> Sempre usar o bom senso para utilizar a progressão da força correta em quaisquer abordagens.</li>
+
+<li> Sempre informe o cidadão o motivo pelo qual está sendo abordado.</li>
+
+ <li>A comunicação via rádio é fundamental para o patrulhamento diário, sendo o principal meio de informar ocorrências e transmitir dados importantes.</li>
+
+<li>Caso alguém esteja comunicando uma QRU ou em acompanhamento de uma ocorrência, aguarde o término ou notifique na rádio para evitar interrupções.</li>
+
+ <h2>Revista ⤵︎</h2>
+
+ Denúncia prestada:
+<li>Quando se tem alguma denúncia informando todas ou grande parte das
+características de um veículo ou indivíduo envolvido em algum delito. Caso as
+características confiram (cor do carro, placa, roupa, cabelo, etc) é feita a revista
+com base na denúncia prestada (exemplo boletim de ocorrência, testemunhas).
+Máscara, coldre e colete:</li>
+
+ <li> A utilização desses itens pelos civis é proibida por lei, sendo configurado como
+crime (ex. ocultação facial), dando a legalidade da revista. Lembrando que
+somente coletes com nome da policia se aplicam a essa legalidade, os de facções
+não se enquadram.</li>
+
+  <li>Cada gênero deverá revistar o seu próprio gênero. Em casos de revista feminina,
+a prioridade é que seja realizada por uma oficial feminina. Caso não haja uma
+disponível, faça o método da "caixa".</li>
+
+
+ <li> A prisão sempre será feita pela Policia Civil, nesses casos sempre chame um oficial da Civil na rádio para o mesmo estar encaminhando o individuo para a prisão, de preferência acompanhe o processo por completo dando apoio aos mesmos.</p></li>
+
+</div>
+
+<div id="abordagens" class="pagina">
+
+<h1>👥 Abordagens</h1>
+
+
+
+
+
+
+
+
+
+
+<h2>👥 Níveis de abordagem</h2>
+<b>CÓDIGO 1</b>
+<p>São abordagens de baixo ou nulo risco, ocorrências mais rotineiras.
+Por ser uma abordagem mais branda, de caráter instrucional, nessa
+abordagem o diálogo é primordial e a princípio, não sendo
+realizada nenhuma revista.</p>
+<li>------------------------------------------------------------------------</li>
+<b>CÓDIGO 2</b>
+<p> abordagem de nível 2 é quando se tem algum tipo de suspeita,
+porém sem confirmação de visual, ou seja, sem o flagrante. Nessas
+abordagens o diálogo também é essencial, devendo ser utilizado
+como primeiro contato, e posteriormente, pedir permissão e passar
+o kit residual ou químico (dependendo da ocasião) no indivíduo.
+Dando positivo, revistá-lo. Por se tratar de uma abordagem de nível
+2, é necessário ficar atento, pois pode se tornar rapidamente uma
+abordagem de nível 3. Dado isso, qualquer movimento suspeito do
+indivíduo, o abordado pode e deve ser algemado para que a
+abordagem siga dentro dos padrões e com sucesso.
+</p>
+<li>------------------------------------------------------------------------</li>
+<b>CÓDIGO 3</b>
+<p>Nessa abordagem nós temos a confirmação visual do delito, ou
+seja, o flagrante. Nessa abordagem a postura do oficial e a
+entonação deve ser mais firme, lembrando que firmeza no tom de
+voz não é sinônimo de falta de educação e desrespeito. Dada a
+possibilidade de confronto nesse tipo de abordagem, é
+necessário manter um contato mais distante e atento, além disso,
+devemos pedir para que o cidadão encoste o veículo e desça do
+mesmo mantendo as mãos na cabeça, assim os mesmos serão
+algemados e revistados.</p>
+<li>------------------------------------------------------------------------</li>
+<h1 style="background-color: rgb(255, 30, 0);">Instruções Gerais</h1>
+<ul>
+    <li>Trate o civil/suspeito com respeito e profissionalismo, independentemente da infração.</li>
+    <li>Em caso de desrespeito à autoridade policial, mantenha a ordem no local e encaminhe o infrator à DP.</li>
+    <li>Utilize o H apenas quando a situação sair do controle ou houver risco à vida.</li>
+    <li>Solicite reforço sempre que estiver em desvantagem numérica.</li>
+    <li>Se você for a viatura de apoio, informe claramente o deslocamento via rádio.</li>
+    <li>Jamais abandone um abordado para atender outra ocorrência.</li>
+    <li>Só reviste o cidadão/veículo com base em suspeita concreta ou flagrante.</li>
+    <li>Ao encontrar algo ilegal, informe a detenção e encaminhe à DP.</li>
+    <li>Toda ação tomada deve ser anunciada verbalmente ao abordado.</li>
+    <li>Ex.: "Estarei realizando uma revista", "Estarei te algemando".</li>
+</ul>
+</div>
+
+<div id="acompanhamento" class="pagina">
+
+<h1>🔎 Acompanhamento</h1>
+
+<p><li>Rampas e escadas são permitidas.</li><br>
+
+<li>Utilizamos a regra do <strong>TETO-CHÃO</strong> para fugas que envolvem rampas. Ela define que, se o teto do seu veículo encostar no chão, mesmo que ele desvire e fique com as quatro rodas no chão, você deverá abandonar o veículo e iniciar fuga a pé, sob pena de punição por PWG.</li><br>
+
+<li>PWG é caracterizado por conduzir um veículo com 3 ou mais pneus furados.</li><br>
+
+<li>É totalmente proibido fugir para interiores em outra dimensão, como Arenas PVP e casas.</li><br>
+
+<li>Na <strong>Fuga Limpa</strong>, não é permitido utilizar qualquer tipo de arma (arma de fogo ou arma branca). A fuga deve ocorrer de carro ou moto e, caso o veículo pare de funcionar ou capote, deverá continuar a pé. É permitido o uso de energético ou drogas e não há tempo limite.</li><br>
+
+<li>Ações consideradas Fuga Limpa: Corrida Ilegal e Caixa Eletrônico.</li><br>
+
+<li>Caso ocorra um capotamento ou queda do veículo, não é permitido retornar ao mesmo para continuar a fuga. A perseguição deverá prosseguir a pé.</li><br>
+
+<li>Em perseguições a pé, os policiais devem utilizar a cabeçada para imobilizar e algemar o fugitivo.</li><br>
+
+<li>Em caso de fuga pela água após uma perseguição com veículo, fica liberado apenas o confronto com socos, tanto por parte do policial quanto do fugitivo.</li><br>
+
+<li>O resgate ou a troca de veículo é permitido. Porém, na segunda troca de veículo, a polícia poderá reagir com Código 3 nos pneus. Em caso de helicópteros e barcos, serão permitidos apenas disparos na lataria para forçar a parada, sem explodir o veículo.</li><br>
+
+<li>Arremessar propositalmente o veículo na água autoriza a aplicação de Código 5 por parte da polícia, por ser considerado falta de amor à vida.</li><br>
+
+<li>O cerco não é permitido durante uma fuga. Policiais não podem bloquear ou trancar um veículo em perseguição.</li><br>
+
+<li><strong>Limite de viaturas:</strong> aplica-se a toda fuga, exceto em Código 5, retomada de visual e sequestros.</li><br>
+
+<li>O limite máximo é de 3 unidades (2 GTMs = 1 unidade), podendo ser acrescido de 1 GRAER ou 1 GTM bônus.</li><br>
+
+<li><strong>Situação 1:</strong> 3 viaturas de quatro rodas + 1 GRAER ou 1 única GTM.</li><br>
+
+<li><strong>Situação 2:</strong> 1 unidade GTM (2 motocicletas) + 2 viaturas + 1 GAEP ou 1 única motocicleta.</li>
+</p>
+
+</div>
+
+<div id="codigoq" class="pagina">
+
+<h1>📻 Código Q</h1>
+
+<table class="tabela-q">
+
+<thead>
+<tr>
+<th>CÓDIGO</th>
+<th>DESCRIÇÃO</th>
+<th>CÓDIGO</th>
+<th>DESCRIÇÃO</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr><td>QAP</td><td>Na escuta</td><td>QRA</td><td>Identificação</td></tr>
+<tr><td>QRR</td><td>Apoio</td><td>QSM</td><td>Repetir a Mensagem</td></tr>
+<tr><td>QSL</td><td>Entendido</td><td>TKS</td><td>Obrigado</td></tr>
+<tr><td>QRU</td><td>Ocorrência</td><td>QRX</td><td>Aguarde</td></tr>
+<tr><td>QTH</td><td>Localização</td><td>QTA</td><td>Cancelar Mensagem</td></tr>
+<tr><td>QTI</td><td>A Caminho</td><td>QTO</td><td>Sanitário</td></tr>
+<tr><td>QSV</td><td>Viatura</td><td>QRV</td><td>Às suas ordens</td></tr>
+<tr><td>QSJ</td><td>Dinheiro</td><td>QRL</td><td>Ocupado</td></tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<div id="viatura" class="pagina">
+
+<h1>🚓 Funções na Viatura</h1>
+
+<p><li style="color: rgb(0, 225, 255);">P1 | CONDUTOR</li></p>
+<p>Responsável por conduzir a viatura, além de ser o responsável por todos dentro da mesma enquanto estiver em movimento.</p>
+<p><li style="color: rgb(98, 137, 189);">P2 | ABORDAGENS E RÁDIO</li></p>
+<p>Responsável pela modulação na rádio, marcar as QRUs no GPS, é quem inicia a abordagem ao suspeito em paradas de trânsito ou situações de controle.</p>
+<p><li style="color: rgb(139, 204, 148);">P3 | COBERTURA E PERÍMETRO</li></p>
+<p>Auxilia o P2 em abordagens de risco ou reforça a ação em zonas hostis, realiza a verificação do perímetro, garantindo que a equipe não seja surpreendida.</p>
+<p><li style="color: rgb(255, 40, 40);">P4 | TRANSPORTE DO DETIDO</li></p>
+<p>Geralmente usado para conduzir o indivíduo.</p>
+</div>
+
+<div id="codigos" class="pagina">
+
+<h1>📡 Códigos de Patrulha</h1>
+
+<table class="tabela-q">
+
+<thead>
+<tr>
+    <th>CÓDIGO</th>
+    <th>DESCRIÇÃO</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+    <td>0</td>
+    <td>Em patrulha (Retorno a patrulha)</td>
+</tr>
+
+<tr>
+    <td>1</td>
+    <td>Baixa Intensidade</td>
+</tr>
+
+<tr>
+    <td>2</td>
+    <td>Média Intensidade</td>
+</tr>
+
+<tr>
+    <td>3</td>
+    <td>Grande Intensidade (Alto risco)</td>
+</tr>
+
+<tr>
+    <td>4</td>
+    <td>Sob controle (Área limpa)</td>
+</tr>
+
+<tr>
+    <td>5</td>
+    <td>Fogo liberado (Código vermelho)</td>
+</tr>
+
+<tr>
+    <td>6</td>
+    <td>Equipe no local (Investigando área)</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<div id="miranda" class="pagina">
+
+<h1>⚖ Lei de Miranda</h1>
+
+<p>A lei de Miranda é de extrema importância ser dita ao detido, pois diz a ele que está sendo preso e seus direitos serão garantidos pelos oficiais e pela justiça. Ele tem o direito de permanecer em silêncio para não se auto incriminar, tem o direito de ser representado por um advogado para manter seus direitos intactos e também seu direito à defesa como réu.</p>
+<br>
+<li><b>
+Os direitos de Miranda devem ser lidos antes de qualquer questionamento investigativo.
+</li>
+<li>Os direitos de Miranda devem ser lidos antes do encaminhamento do meliante para o perímetro do Departamento Policial.</li></b>
+<br>
+<br>
+<h2 style="text-align:center;"> "Você tem o direito de permanecer em silêncio; tudo o
+que disser poderá ser usado contra você no tribunal.
+Você tem direito a uma ligação e a um advogado.
+Você entende seus direitos?"</h2>
+</div>
+
+
+
+<div id="armamento" class="pagina">
+
+<h1>🔫 Armamento</h1>
+
+<div class="alerta-armamento">
+    <i class="fa-solid fa-triangle-exclamation"></i>
+    <span>
+        Qualquer utilização inadequada será considerada uma infração de natureza grave.
+    </span>
+</div>
+
+<p style="margin-top:25px;">
+O armamento policial possui uso exclusivo e controlado pelo Departamento de Polícia.
+Seu porte não simboliza apenas poder, mas também compromisso, preparo técnico e
+responsabilidade no exercício da função.
+</p>
+<br>
+<li>Todo armamento utilizado deve ser fornecido ou autorizado pelo Departamento.</li>
+<br>
+<li>O uso de armas letais é autorizado apenas em situações de ameaça real à vida do agente ou de terceiros.</li>
+<br>
+<li>Aponte sua arma somente quando houver risco iminente ou ação operacional justificada.</li>
+<br>
+<li>É proibido portar ou utilizar armas não autorizadas pelo Departamento.</li>
+<br>
+<li>Totalmente proibido o uso de armamento ilegal.</li>
+</div>
+<script>
+
+function mostrarPagina(id, elemento){
+
+    // Esconde todas as páginas
+    document.querySelectorAll(".pagina").forEach(function(pagina){
+
+        pagina.classList.remove("active");
+
+    });
+
+
+    // Mostra a página selecionada
+    let pagina = document.getElementById(id);
+
+    if(pagina){
+
+        pagina.classList.add("active");
+
+    }
+
+
+    // Remove destaque do menu
+    document.querySelectorAll(".menu li").forEach(function(item){
+
+        item.classList.remove("active");
+
+    });
+
+
+    // Adiciona destaque no item clicado
+    elemento.classList.add("active");
+
+
+    // Volta o scroll para o topo
+    document.querySelector(".main").scrollTop = 0;
+
+}
+
+// Função para fazer os cards funcionarem como botões de navegação
+function clicarDoCard(idPagina) {
+    let itemMenu = document.getElementById("menu-" + idPagina);
+    if(itemMenu) {
+        mostrarPagina(idPagina, itemMenu);
+    }
+}
+
+
+//
+// SISTEMA DE PESQUISA
+//
+
+const pesquisa = document.querySelector(".search input");
+
+
+pesquisa.addEventListener("keyup", function(){
+
+
+    let texto = pesquisa.value.toLowerCase();
+
+
+    let paginas = document.querySelectorAll(".pagina");
+
+
+    paginas.forEach(function(pagina){
+
+
+        let conteudo = pagina.innerText.toLowerCase();
+
+
+        if(conteudo.includes(texto)){
+
+            pagina.style.display = "";
+
+        }else{
+
+            pagina.style.display = "none";
+
+        }
+
+
+    });
+
+
+
+    // Se apagar a pesquisa,
+    // volta ao funcionamento normal
+
+    if(texto === ""){
+
+        document.querySelectorAll(".pagina").forEach(function(pagina){
+
+            pagina.style.display = "";
+
+        });
+
+    }
+
+
+});
+
+
+//
+// ANIMAÇÃO AO ABRIR PÁGINA
+//
+
+document.querySelectorAll(".pagina").forEach(function(pagina){
+
+
+    pagina.style.transition="0.3s";
+
+
+});
+
+
+
+</script>
+
+
+</body>
+
+</html>
